@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "mode": "endpoint",
+  "startup_s": 143.80485820800823,
+  "ready_wait_s": 37.190520499993,
+  "load_s": null,
+  "latency_s": [
+    6.132631165994098,
+    2.917864582996117,
+    2.994037374999607,
+    2.9673160829988774,
+    2.9494820830004755,
+    2.9449495829903753,
+    2.9661025000095833,
+    3.08539770799689,
+    3.03800341700844,
+    3.0265980000112904
+  ],
+  "billable_s": 214.06983904200024,
+  "billing_basis": "create to delete call, wall clock",
+  "config": {
+    "model": "Sana_1600M_1024px",
+    "gpu": "L40S",
+    "preset": "1gpu-8vcpu-32gb",
+    "preemptible": true,
+    "image": "cr.eu-north1.nebius.cloud/e00gw2b7v3pxetvpy7/sana-serve:660347b",
+    "character": "Captain Pip Marlow, a cheerful 14-year-old sea captain with a freckled face, messy copper hair, a patched red bandana, and an oversized navy captain's coat with brass buttons and rolled-up sleeves, accompanied by a small orange tabby cat in a tiny sailor scarf, vibrant anime illustration style, clean line art, soft cel shading"
+  },
+  "env": {
+    "driver": null,
+    "cuda": null,
+    "torch": null,
+    "diffusers": null,
+    "peak_vram_gb": null
+  },
+  "assets": [
+    {
+      "file": "pip-01.png",
+      "bytes": 387789,
+      "sha256": "c6d178bbccf9c40ae663cd9d1c04cc8d21cad258bb2a0fcadd0d499e645c6825",
+      "seed": 101,
+      "scene": "standing proudly at the bow of a tiny wooden sailboat, pointing at the horizon at sunrise"
+    },
+    {
+      "file": "pip-02.png",
+      "bytes": 526259,
+      "sha256": "4cc4af17310e77fd048973f01ae8e44343763a411066894557037d604745d749",
+      "seed": 102,
+      "scene": "steering the ship's wheel through a wild storm, waves crashing, rain and lightning"
+    },
+    {
+      "file": "pip-03.png",
+      "bytes": 467319,
+      "sha256": "37174a20e7ef08c4d523907b9aac4ecef0314439f1568b18910d5156a444f1c0",
+      "seed": 103,
+      "scene": "studying a large treasure map by lantern light in a cozy cabin, the cat sleeping on the map"
+    },
+    {
+      "file": "pip-04.png",
+      "bytes": 438723,
+      "sha256": "07fa90c01f2a35e6c9c29afd61798d2ff9be9248bb13eb1fb29fec87d79a286b",
+      "seed": 104,
+      "scene": "shouting 'Land ho!' from the crow's nest, seagulls circling, bright blue sky"
+    },
+    {
+      "file": "pip-05.png",
+      "bytes": 379841,
+      "sha256": "b65567c0bfc813ca146eb47c1db0b9c0f4bacaacf3346fef87c90ba70e751ccf",
+      "seed": 105,
+      "scene": "hosting a feast on deck with a giant fish on a grill, laughing with mouth full"
+    },
+    {
+      "file": "pip-06.png",
+      "bytes": 388519,
+      "sha256": "4fb6d478e4a8629796f10919e23ec249c8888e1edfb95c14768bbbef1c7bb3b0",
+      "seed": 106,
+      "scene": "wading onto a tropical island beach with turquoise water, palm trees and a half-buried treasure chest"
+    },
+    {
+      "file": "pip-07.png",
+      "bytes": 396541,
+      "sha256": "00930dd7d3cb38ec24cb90657b0177b73bb677d95eaee3f2e0edc03165b1a950",
+      "seed": 107,
+      "scene": "sword-fighting a giant friendly crab with a wooden practice sword, comedic action pose"
+    },
+    {
+      "file": "pip-08.png",
+      "bytes": 328415,
+      "sha256": "b3faac4288fc9b5b16019936a06a348d61588e5300d9521739648b9516a1f030",
+      "seed": 108,
+      "scene": "sitting on the railing at night under a starry sky and full moon, the cat curled in their lap"
+    },
+    {
+      "file": "pip-09.png",
+      "bytes": 483571,
+      "sha256": "7b6e0a78e3b6e0520079b94d12ebc47eacb6640543828d530e576992673fca1d",
+      "seed": 109,
+      "scene": "bargaining at a colorful harbor market, stalls of fruit and lanterns, busy crowd"
+    },
+    {
+      "file": "pip-10.png",
+      "bytes": 456788,
+      "sha256": "fcb87db58dfd90db15507183a980f75a5fd6adfb9d486e79ce1a8c8bb44a61a1",
+      "seed": 110,
+      "scene": "raising a homemade flag showing a cat paw over crossed oars, the sail full of wind"
+    }
+  ],
+  "status": "ok",
+  "started_at": "2026-12-11T10:10:52.080088+00:00",
+  "finished_at": "2026-12-11T10:16:18.320883+00:00"
+}

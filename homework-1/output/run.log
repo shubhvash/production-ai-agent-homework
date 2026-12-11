@@ -1,0 +1,23 @@
+tee: hw1-output/run.log: No such file or directory
+Created endpoint aiendpoint-e00ke85vdc2ybat71k
+     8.8s  PROVISIONING
+    53.9s  STARTING
+    99.1s  IMAGE_PULLING
+   138.2s  STARTING
+   143.8s  RUNNING
+RUNNING after 143.8s at https://port8000-k1xng0ncwqyssxp.tunnel.applications.eu-north1.nebius.cloud
+Model ready after 37.2s more
+Generated in 6.1 s
+Generated in 2.9 s
+Generated in 3.0 s
+Generated in 3.0 s
+Generated in 2.9 s
+Generated in 2.9 s
+Generated in 3.0 s
+Generated in 3.1 s
+Generated in 3.0 s
+Generated in 3.0 s
+Deleted endpoint aiendpoint-e00ke85vdc2ybat71k
+Median generation: 2.98s over 10 images
+
+[exited with code 1]
