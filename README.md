@@ -39,3 +39,28 @@ python hw1_run.py --cost   # recomputes the cost numbers from output/metrics.jso
 ```
 
 The script makes a fresh Endpoint token for each run and never writes it to disk. Check `nebius ai endpoint list` afterwards to confirm nothing is left running.
+
+## Homework 2: Media Agent
+
+The media agent from Module 2 with Leo's birthday-card idea (a red bicycle with a bow): first the agent starts and stops its own Sana Endpoint, then it makes keyframe options in one GPU Job; after that, an image judge is tested and put in the review loop.
+
+| Question | Answer |
+|---|---|
+| Q1. Tool calls with an Endpoint | 3: `start_endpoint` → `generate_image` → `stop_endpoint` |
+| Q2. Images from a Job (6 prompts asked) | 4: the 6-prompt call was refused, the retry with 4 ran one Job |
+| Q3. Cost per image with a Job | $0.03 (219 s × $2.07/h ÷ 4 images = $0.031) |
+| Q4. PASS with the shorter brief | 2 of 3: the signature isn't against the brief any more |
+| Q5. Judge consistency | 15 of 15 verdicts match the reference |
+| Q6. Reviews with one batch | 2, both RETRY; no second batch, no video |
+
+Details and evidence: [homework-2/answers.md](homework-2/answers.md). The notebooks with their outputs: [03-gpu-tools.ipynb](homework-2/03-gpu-tools.ipynb) (Q1–Q3) and [04-judge-loop.ipynb](homework-2/04-judge-loop.ipynb) (Q4–Q6).
+
+### Reproduce
+
+Needs [uv](https://docs.astral.sh/uv/), the [Nebius CLI](https://docs.nebius.com/cli) logged in, an Object Storage bucket with an AWS CLI profile for it, and a `.env` with `NEBIUS_API_KEY`, `BUCKET` and `AWS_PROFILE`.
+
+```bash
+cd homework-2
+uv sync
+uv run jupyter lab   # run 03-gpu-tools.ipynb, then 04-judge-loop.ipynb; run the Clean up cell at the end
+```
